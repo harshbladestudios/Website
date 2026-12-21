@@ -42,11 +42,23 @@
   const frame = document.querySelector(".frame");
   const video = frame && frame.querySelector("video");
   if (frame && video) {
-    const noVideo = () => { frame.classList.add("no-video"); video.removeAttribute("src"); };
+    // Phones get the vertical cut of the footage, which fills the screen.
+    if (window.matchMedia("(max-width: 640px)").matches && video.dataset.portraitSrc) {
+      frame.classList.add("is-portrait");
+      video.poster = video.dataset.portraitPoster;
+      const src = video.querySelector("source");
+      if (src) { src.src = video.dataset.portraitSrc; video.load(); }
+      const still = frame.querySelector("img");
+      if (still) still.src = video.dataset.portraitPoster;
+    }
+    // Fall back to the still only if no video ever arrives (a swapped source's abort is not a failure).
+    const noVideo = () => setTimeout(() => {
+      if (video.readyState === 0 && video.networkState === 3) frame.classList.add("no-video");
+    }, 400);
     const source = video.querySelector("source");
     if (source) source.addEventListener("error", noVideo);
     video.addEventListener("error", noVideo);
-    if (video.networkState === 3) noVideo();
+    noVideo();
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (calm) video.controls = true;
     else if ("IntersectionObserver" in window) {

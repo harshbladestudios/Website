@@ -23,6 +23,7 @@ Drop files into `docs/img/` with these exact names. The placeholders disappear b
 | `harsh.jpg` | Your photo, beside "Harshblade is one person." (shown in black and white) | 4:5 portrait, about 960×1200 |
 | `capture-firestorm.jpg` | In-game capture (Capture Kit Shot 01) | 1920×1080 |
 | `firstlook.mp4` (optional) | A 10–20 s in-game clip for First look: muted, looping, H.264, under about 5 MB. The JPEG above is its poster frame | 1920×1080 or 1280×720 |
+| `firstlook-portrait.mp4` and `capture-firestorm-portrait.jpg` | The vertical cut and its still, shown on phones (640px wide and under) | 1080×1920 |
 | `og.png` (already made) | The share image link previews show. Rebuild it from `tools/og-image.html` | 1200×630 |
 
 Keep each image under about 300 KB (JPEG, quality 80) so the site loads fast on mobile data.
@@ -48,3 +49,5 @@ Some changes need a small HTML edit. Ask Claude:
 ## Fonts
 
 The site loads Alfa Slab One, Big Shoulders Display and Hind from Google Fonts, all under the SIL Open Font License. Self-hosting them in `docs/fonts/` would make the site faster and more private, but that means downloading the font files first.
+
+Original full-size captures and photos live in `media-source/`, which git ignores. The site uses web-sized copies made from them.

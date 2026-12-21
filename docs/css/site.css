@@ -356,3 +356,6 @@ section[id] { scroll-margin-top: 5rem; }
 
 /* No footage yet: the section waits off the page rather than showing an empty frame. */
 .firstlook:has(.frame.no-video.is-empty) { display: none; }
+
+/* Phones: the vertical cut of the footage, nearly full screen. */
+.frame.is-portrait { aspect-ratio: 9 / 16; max-height: 82svh; margin-inline: auto; }
