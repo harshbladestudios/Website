@@ -30,7 +30,6 @@
   <nav aria-label="Sections">
     <a href="#unpyred">Unpyred</a>
     <a href="#studio">Studio</a>
-    <a href="#journal">Journal</a>
     <a href="press.html">Press</a>
   </nav>
 </header>
@@ -86,33 +85,33 @@
     <p class="lede reveal">Every element leaves a mark on an enemy. Hit that mark with the right second element and the two react, and each reaction leaves a new mark. Every hit sets up the next.</p>
 
     <ul class="elements reveal" aria-label="The five elements">
-      <li style="--el:#e8452c"><span class="swatch" aria-hidden="true"></span>Fire<small>Burning</small></li>
-      <li style="--el:#9be7b0"><span class="swatch" aria-hidden="true"></span>Wind<small>Airborne</small></li>
-      <li style="--el:#3a8dff"><span class="swatch" aria-hidden="true"></span>Water<small>Soaked</small></li>
-      <li style="--el:#d9a441"><span class="swatch" aria-hidden="true"></span>Earth<small>Grounded</small></li>
-      <li style="--el:#8b5cf6"><span class="swatch" aria-hidden="true"></span>Space<small>Weightless</small></li>
+      <li style="--el:#f39156"><span class="swatch" aria-hidden="true"></span>Fire<small>Burning</small></li>
+      <li style="--el:#accab2"><span class="swatch" aria-hidden="true"></span>Wind<small>Airborne</small></li>
+      <li style="--el:#6fbada"><span class="swatch" aria-hidden="true"></span>Water<small>Soaked</small></li>
+      <li style="--el:#d2a36f"><span class="swatch" aria-hidden="true"></span>Earth<small>Grounded</small></li>
+      <li style="--el:#b098ee"><span class="swatch" aria-hidden="true"></span>Space<small>Weightless</small></li>
     </ul>
 
     <ol class="loop reveal" aria-label="The reaction loop">
-      <li class="loop__state" style="--el:#e8452c">Burning</li>
+      <li class="loop__state" style="--el:#f39156">Burning</li>
       <li class="loop__step">
         <h3>Steam</h3>
-        <p class="loop__with"><span class="swatch" style="--el:#3a8dff" aria-hidden="true"></span>Water on burning</p>
+        <p class="loop__with"><span class="swatch" style="--el:#6fbada" aria-hidden="true"></span>Water on burning</p>
         <p class="loop__does">Everyone in the cloud misses for three seconds.</p>
       </li>
-      <li class="loop__state" style="--el:#3a8dff">Soaked</li>
+      <li class="loop__state" style="--el:#6fbada">Soaked</li>
       <li class="loop__step">
         <h3>Storm</h3>
-        <p class="loop__with"><span class="swatch" style="--el:#9be7b0" aria-hidden="true"></span>Wind on soaked</p>
+        <p class="loop__with"><span class="swatch" style="--el:#accab2" aria-hidden="true"></span>Wind on soaked</p>
         <p class="loop__does">Lightning jumps between them, up to five times.</p>
       </li>
-      <li class="loop__state" style="--el:#9be7b0">Airborne</li>
+      <li class="loop__state" style="--el:#accab2">Airborne</li>
       <li class="loop__step">
         <h3>Firestorm</h3>
-        <p class="loop__with"><span class="swatch" style="--el:#e8452c" aria-hidden="true"></span>Fire on airborne</p>
-        <p class="loop__does">Inside a tornado, the whole tornado catches.</p>
+        <p class="loop__with"><span class="swatch" style="--el:#f39156" aria-hidden="true"></span>Fire on airborne</p>
+        <p class="loop__does">Inside a tornado, the whole tornado catches fire.</p>
       </li>
-      <li class="loop__state loop__state--back" style="--el:#e8452c">Burning again</li>
+      <li class="loop__state loop__state--back" style="--el:#f39156">Burning again</li>
     </ol>
     <p class="aside reveal">Earth and Space have their own reactions on the way, and some will stay hidden until you find them.</p>
   </section>
@@ -141,38 +140,11 @@
     <div class="studio__text">
       <h2 id="studio-title" class="heading reveal">Harshblade is one person.</h2>
       <p class="reveal">I'm Harsh. I'm in the final year of my BTech in India, so the days go to placements, exams and a final-year project, and the nights go to this.</p>
-      <p class="reveal">I started Unpyred on 10 December 2026 with a grey capsule and one question: is this fun with no art at all? Everything since is in the journal below, including what didn't work.</p>
+      <p class="reveal">I started Unpyred on 10 December 2026 with a grey capsule and one question: is this fun with no art at all? I share what works, and what doesn't, every week on YouTube and Instagram.</p>
       <p class="reveal">A new clip goes up every Monday, Wednesday and Friday.</p>
     </div>
   </section>
 
-  <!-- Journal -->
-  <section class="journal" id="journal" aria-labelledby="journal-title">
-    <div class="journal__head">
-      <h2 id="journal-title" class="heading reveal">Journal</h2>
-      <div class="filter reveal" role="group" aria-label="Show entries">
-        <button type="button" aria-pressed="true" data-show="all">All</button>
-        <button type="button" aria-pressed="false" data-show="build">Built</button>
-        <button type="button" aria-pressed="false" data-show="bug">Broken</button>
-        <button type="button" aria-pressed="false" data-show="cut">Cut</button>
-      </div>
-    </div>
-    <ol class="entries">
-      <li data-kind="build"><time datetime="2026-12-10">10 Dec</time><p><strong>A capsule in an empty arena.</strong> Movement, a dodge, a camera. No art, on purpose.</p><span class="kind">Built</span></li>
-      <li data-kind="build"><time datetime="2026-12-10">10 Dec</time><p><strong>The first element hit.</strong> Enemies, waves, a way to win and a way to lose.</p><span class="kind">Built</span></li>
-      <li data-kind="build"><time datetime="2026-12-11">11 Dec</time><p><strong>Firestorm, the first reaction.</strong> The moment the game started to make sense.</p><span class="kind">Built</span></li>
-      <li data-kind="build"><time datetime="2026-12-11">11 Dec</time><p><strong>Water, Steam and Storm.</strong> A third element, two more reactions, and a Brute to test them on.</p><span class="kind">Built</span></li>
-      <li data-kind="bug"><time datetime="2026-12-11">11 Dec</time><p><strong>Everyone sank into the floor.</strong> Fine in the editor, knee-deep in the build. Fixed the same day.</p><span class="kind">Broken</span></li>
-      <li data-kind="cut"><time datetime="2026-12-11">11 Dec</time><p><strong>One-way reactions.</strong> One reaction came up constantly and another almost never. Replaced by the loop.</p><span class="kind">Cut</span></li>
-      <li data-kind="build"><time datetime="2026-12-14">14 Dec</time><p><strong>The Last Ghat, and the Keeper.</strong> The first real level and the first boss.</p><span class="kind">Built</span></li>
-      <li data-kind="build"><time datetime="2026-12-16">16 Dec</time><p><strong>The opening.</strong> A body in a burning pyre, a hook, and "Not yet. Up."</p><span class="kind">Built</span></li>
-      <li data-kind="build"><time datetime="2026-12-17">17 Dec</time><p><strong>Fire that is fire.</strong> A combustion simulation, coloured by temperature the way hot things really glow.</p><span class="kind">Built</span></li>
-      <li data-kind="build"><time datetime="2026-12-19">19 Dec</time><p><strong>Stone, wood and sound.</strong> A kit of ghat architecture and the first recorded sounds.</p><span class="kind">Built</span></li>
-      <li data-kind="bug"><time datetime="2026-12-21">21 Dec</time><p><strong>Ghosts with half a body.</strong> They were meant to fade below the knees. They faded from the chest.</p><span class="kind">Broken</span></li>
-      <li data-kind="cut"><time datetime="2026-12-21">21 Dec</time><p><strong>Fighting in the air.</strong> Built in the morning, cut by the evening.</p><span class="kind">Cut</span></li>
-      <li data-kind="cut"><time datetime="2026-12-21">21 Dec</time><p><strong>Floating.</strong> The better you fought, the higher you rose. With the real character, he just looked like he was standing on nothing.</p><span class="kind">Cut</span></li>
-    </ol>
-  </section>
 
   <!-- Follow -->
   <section class="follow" aria-labelledby="follow-title">

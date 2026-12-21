@@ -1,4 +1,4 @@
-/* Harshblade: nav state, reveals and the journal filter. */
+/* Harshblade: nav state, reveals, the scene lines and the first look video. */
 (() => {
   /* Nav darkens once the opening has scrolled away. */
   const nav = document.getElementById("nav");
@@ -21,20 +21,28 @@
   const track = document.getElementById("track");
   const lines = Array.from(document.querySelectorAll(".scene__line"));
   if (track && lines.length) {
-    let current = -2;
+    // Each line's distance from the current position, continuous with scroll: no jumps when
+    // scrolling fast, no dead gaps when scrolling slow, and the next line always faintly visible.
+    const box = lines[0].parentElement;
+    const layout = () => {
+      const tallest = Math.max(...lines.map((l) => l.offsetHeight));
+      box.style.setProperty("--gap", (tallest + 28) + "px");
+    };
+    let queued = false;
     const step = () => {
+      queued = false;
       const r = track.getBoundingClientRect();
       const span = r.height - window.innerHeight;
       const p = span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : 1;
-      const idx = p < 0.08 ? -1 : Math.min(lines.length - 1, Math.floor((p - 0.08) / (0.92 / lines.length)));
-      if (idx !== current) {
-        current = idx;
-        lines.forEach((l, i) => l.classList.toggle("is-on", i === idx));
-      }
+      // Start with the first line waiting below; end held on the last line.
+      const pos = -0.75 + Math.min(1, p / 0.88) * (lines.length - 1 + 0.75);
+      lines.forEach((l, i) => l.style.setProperty("--d", (i - pos).toFixed(3)));
     };
+    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(step); } };
+    layout();
     step();
-    window.addEventListener("scroll", step, { passive: true });
-    window.addEventListener("resize", step);
+    window.addEventListener("scroll", queue, { passive: true });
+    window.addEventListener("resize", () => { layout(); queue(); });
   }
 
   /* First look: a muted loop when docs/img/firstlook.mp4 exists, the still image when it doesn't.
@@ -70,11 +78,4 @@
     }
   }
 
-  /* Journal filter. */
-  const buttons = Array.from(document.querySelectorAll(".filter button"));
-  const entries = Array.from(document.querySelectorAll(".entries li"));
-  buttons.forEach((b) => b.addEventListener("click", () => {
-    buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    entries.forEach((e) => { e.hidden = b.dataset.show !== "all" && e.dataset.kind !== b.dataset.show; });
-  }));
 })();

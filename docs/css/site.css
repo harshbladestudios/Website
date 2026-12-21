@@ -46,7 +46,7 @@ p { margin: 0; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 50; background: var(--text); color: var(--bg); padding: 0.5rem 1rem; }
 
 /* A small caps label voice: nav, terms, kinds. */
-.nav a, .facts dt, .kind, .filter button, .opening__next, .entries time, .foot {
+.nav a, .facts dt, .kind, .opening__next, .foot {
   font-size: 0.75rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
 }
 
@@ -130,8 +130,14 @@ p { margin: 0; }
   font-size: clamp(1.35rem, 2.6vw, 2.15rem); font-weight: 300; line-height: 1.35;
   text-shadow: 0 2px 30px rgba(0, 0, 0, 0.95);
 }
-.js .scene__line { opacity: 0; transform: translateY(14px); filter: blur(8px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease), filter 0.9s var(--ease); }
-.js .scene__line.is-on { opacity: 1; transform: none; filter: none; }
+/* Scroll-linked: the current line sits in the middle, the next one waits faintly below it. site.js sets --d (distance from the current line). */
+.js .scene__line {
+  --d: 1;
+  opacity: clamp(0, calc(1 - max(var(--d), 0) * 0.72 + min(var(--d), 0) * 1.6), 1);
+  transform: translateY(calc(var(--d) * var(--gap, 7.5rem)));
+  filter: blur(calc(min(abs(var(--d)), 1.2) * 2px));
+  will-change: transform, opacity;
+}
 html:not(.js) .scene__lines { position: static; padding: 2rem var(--gutter); gap: 1.5rem; }
 html:not(.js) .scene__line { grid-area: auto; }
 .facts, .actions { position: relative; z-index: 2; width: min(var(--wide), 100% - 2 * var(--gutter)); margin-inline: auto; }
@@ -160,7 +166,7 @@ html:not(.js) .scene__line { grid-area: auto; }
 .btn--quiet { color: var(--muted); border-color: var(--line); cursor: default; }
 
 /* ---------- Shared section grammar ---------- */
-.mechanic, .firstlook, .studio, .journal, .follow {
+.mechanic, .firstlook, .studio, .follow {
   width: min(var(--wide), 100% - 2 * var(--gutter));
   margin-inline: auto;
   padding-bottom: var(--section);
@@ -240,29 +246,6 @@ section[id] { scroll-margin-top: 5rem; }
 .studio:has(.portrait.is-empty) .studio__text { grid-template-columns: 0.9fr 1.1fr; column-gap: clamp(2rem, 6vw, 5.5rem); }
 .studio:has(.portrait.is-empty) .studio__text .heading { grid-row: 1 / span 3; margin: 0; }
 
-/* ---------- Journal ---------- */
-.journal__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem 3rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
-.filter { display: flex; gap: 0.25rem; }
-.filter button {
-  min-height: 40px; padding: 0.5rem 0.9rem;
-  font-family: inherit; color: var(--muted); background: transparent; border: 1px solid transparent; cursor: pointer;
-  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
-}
-.filter button:hover { color: var(--text); }
-.filter button[aria-pressed="true"] { color: var(--text); border-color: var(--line); }
-.entries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.entries li {
-  display: grid; grid-template-columns: 7rem 1fr 6rem; gap: 1.5rem; align-items: baseline;
-  padding: 1.3rem 0; border-bottom: 1px solid var(--line);
-}
-.entries li[hidden] { display: none; }
-.entries time { color: var(--faint); font-variant-numeric: tabular-nums; }
-.entries p { color: var(--muted); max-width: 70ch; }
-.entries strong { color: var(--text); font-weight: 400; }
-.kind { text-align: right; color: var(--faint); }
-.entries [data-kind="bug"] .kind { color: color-mix(in srgb, var(--ember) 78%, #fff); }
-.entries [data-kind="cut"] strong { text-decoration: line-through; text-decoration-color: var(--faint); text-decoration-thickness: 1px; }
-
 /* ---------- Follow ---------- */
 .follow { text-align: center; }
 .follow__title {
@@ -317,17 +300,13 @@ section[id] { scroll-margin-top: 5rem; }
   .nav nav { gap: 1.1rem; }
   .facts { grid-template-columns: 1fr; }
   .facts div { padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
-  .entries li { grid-template-columns: 1fr auto; gap: 0.4rem 1rem; }
-  .entries time { grid-column: 1; }
-  .entries .kind { grid-column: 2; grid-row: 1; }
-  .entries p { grid-column: 1 / -1; }
   .scene__lines { top: 34svh; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .opening__glow { animation: none; }
-  .js .reveal, .js .scene__line { opacity: 1; transform: none; filter: none; transition: none; }
-  .js .scene__line:not(.is-on) { opacity: 0; }
+  .js .reveal { opacity: 1; transform: none; filter: none; transition: none; }
+  .js .scene__line { filter: none; }
 }
 
 /* ---------- Press page ---------- */
