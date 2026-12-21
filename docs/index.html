@@ -10,6 +10,11 @@
 <meta property="og:description" content="An independent game studio of one, in India. His funeral pyre refused to burn him.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://harshblade.com/">
+<meta property="og:image" content="https://harshblade.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HARSHBLADE: an independent game studio of one, India. Now making Unpyred.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&display=swap" rel="stylesheet">
@@ -116,8 +121,13 @@
   <section class="firstlook" aria-labelledby="firstlook-title">
     <h2 id="firstlook-title" class="heading reveal">First look</h2>
     <figure class="frame reveal" data-slot>
-      <!-- Capture slot: docs/img/capture-firestorm.jpg, 1920x1080 (Capture Kit Shot 01). Shown automatically once the file exists. -->
-      <img src="img/capture-firestorm.jpg" alt="Unpyred gameplay: a burning tornado on the river ghat at night" width="1920" height="1080" loading="lazy" onerror="this.closest('[data-slot]').classList.add('is-empty')">
+      <!-- Video slot: docs/img/firstlook.mp4 (H.264, 1920x1080 or 1280x720, 10-20 s, muted loop, under ~5 MB).
+           Still slot: docs/img/capture-firestorm.jpg, 1920x1080. It is the video's poster, and stands in when there is no video.
+           The section stays hidden until at least one of them exists. -->
+      <video class="frame__video" muted loop playsinline preload="metadata" poster="img/capture-firestorm.jpg" aria-label="Unpyred gameplay: a burning tornado on the river ghat at night">
+        <source src="img/firstlook.mp4" type="video/mp4">
+      </video>
+      <img src="img/capture-firestorm.jpg" alt="Unpyred gameplay: a burning tornado on the river ghat at night" width="1920" height="1080" onerror="this.closest('[data-slot]').classList.add('is-empty')">
       <figcaption class="frame__empty">The first in-game footage arrives with the next clip. Everything shown here will be real gameplay.</figcaption>
     </figure>
   </section>

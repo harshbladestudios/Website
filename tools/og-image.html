@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1200" height="630"></canvas>
+<script>
+(async () => {
+  await document.fonts.load('250 80px Archivo'); await document.fonts.load('500 20px Archivo'); await document.fonts.ready;
+  const c = document.getElementById('c'), x = c.getContext('2d');
+  x.fillStyle = '#0b0a09'; x.fillRect(0, 0, 1200, 630);
+  // The fire just out of frame: a warm glow rising from below.
+  let g = x.createRadialGradient(600, 830, 0, 600, 830, 620);
+  g.addColorStop(0, 'rgba(232,92,36,0.42)'); g.addColorStop(0.45, 'rgba(160,44,14,0.16)'); g.addColorStop(1, 'rgba(11,10,9,0)');
+  x.fillStyle = g; x.fillRect(0, 0, 1200, 630);
+  // Ash and a few embers, seeded so the image is reproducible.
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 140; i++) {
+    const px = r() * 1200, py = r() * 630, ember = r() < 0.08, rad = ember ? 1 + r() : 0.5 + r() * 1.4;
+    const fade = Math.min(1, (630 - py) / 160) * Math.min(1, py / 200);
+    x.fillStyle = ember ? `rgba(255,${150 + r() * 60 | 0},70,${(0.6 + r() * 0.4) * fade})` : `rgba(206,198,188,${(0.08 + r() * 0.3) * fade})`;
+    if (ember) { x.shadowColor = 'rgba(255,110,40,0.9)'; x.shadowBlur = 8; } else x.shadowBlur = 0;
+    x.beginPath(); x.arc(px, py, rad, 0, 6.283); x.fill();
+  }
+  x.shadowBlur = 0;
+  const spaced = (text, y, font, track, color) => {
+    x.font = font; x.fontStretch = 'expanded'; x.fillStyle = color; x.textBaseline = 'alphabetic';
+    const ws = [...text].map(ch => x.measureText(ch).width);
+    const total = ws.reduce((a, b) => a + b, 0) + track * (text.length - 1);
+    let px = 600 - total / 2;
+    [...text].forEach((ch, i) => { x.fillText(ch, px, y); px += ws[i] + track; });
+  };
+  spaced('HARSHBLADE', 318, '250 96px Archivo', 8, '#ece6db');
+  spaced('AN INDEPENDENT GAME STUDIO OF ONE  ·  INDIA', 384, '500 17px Archivo', 3.4, '#9a9288');
+  spaced('NOW MAKING  UNPYRED', 548, '500 16px Archivo', 3.6, '#ece6db');
+  x.fillStyle = 'rgba(232,69,44,0.9)'; x.fillRect(599.5, 566, 1, 28);
+  const data = c.toDataURL('image/png');
+  const res = await fetch('/save', { method: 'POST', body: data });
+  document.title = 'saved ' + res.status;
+})();
+</script></body></html>

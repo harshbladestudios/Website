@@ -37,6 +37,27 @@
     window.addEventListener("resize", step);
   }
 
+  /* First look: a muted loop when docs/img/firstlook.mp4 exists, the still image when it doesn't.
+     It plays only while on screen, and never on its own under reduced motion. */
+  const frame = document.querySelector(".frame");
+  const video = frame && frame.querySelector("video");
+  if (frame && video) {
+    const noVideo = () => { frame.classList.add("no-video"); video.removeAttribute("src"); };
+    const source = video.querySelector("source");
+    if (source) source.addEventListener("error", noVideo);
+    video.addEventListener("error", noVideo);
+    if (video.networkState === 3) noVideo();
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (calm) video.controls = true;
+    else if ("IntersectionObserver" in window) {
+      new IntersectionObserver((es) => es.forEach((e) => {
+        if (frame.classList.contains("no-video")) return;
+        if (e.isIntersecting) video.play().catch(() => { video.controls = true; });
+        else video.pause();
+      }), { threshold: 0.25 }).observe(video);
+    }
+  }
+
   /* Journal filter. */
   const buttons = Array.from(document.querySelectorAll(".filter button"));
   const entries = Array.from(document.querySelectorAll(".entries li"));
