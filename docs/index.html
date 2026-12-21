@@ -85,33 +85,33 @@
     <p class="lede reveal">Every element leaves a mark on an enemy. Hit that mark with the right second element and the two react, and each reaction leaves a new mark. Every hit sets up the next.</p>
 
     <ul class="elements reveal" aria-label="The five elements">
-      <li style="--el:#f39156"><span class="swatch" aria-hidden="true"></span>Fire<small>Burning</small></li>
-      <li style="--el:#accab2"><span class="swatch" aria-hidden="true"></span>Wind<small>Airborne</small></li>
-      <li style="--el:#6fbada"><span class="swatch" aria-hidden="true"></span>Water<small>Soaked</small></li>
-      <li style="--el:#d2a36f"><span class="swatch" aria-hidden="true"></span>Earth<small>Grounded</small></li>
-      <li style="--el:#b098ee"><span class="swatch" aria-hidden="true"></span>Space<small>Weightless</small></li>
+      <li><img class="el-icon" src="img/el/fire.png" alt="" width="96" height="96">Fire<small>Burning</small></li>
+      <li><img class="el-icon" src="img/el/wind.png" alt="" width="96" height="96">Wind<small>Airborne</small></li>
+      <li><img class="el-icon" src="img/el/water.png" alt="" width="96" height="96">Water<small>Soaked</small></li>
+      <li><img class="el-icon" src="img/el/earth.png" alt="" width="96" height="96">Earth<small>Grounded</small></li>
+      <li><img class="el-icon" src="img/el/space.png" alt="" width="96" height="96">Space<small>Weightless</small></li>
     </ul>
 
     <ol class="loop reveal" aria-label="The reaction loop">
-      <li class="loop__state" style="--el:#f39156">Burning</li>
+      <li class="loop__state" style="--icon:url(../img/el/fire.png)">Burning</li>
       <li class="loop__step">
         <h3>Steam</h3>
-        <p class="loop__with"><span class="swatch" style="--el:#6fbada" aria-hidden="true"></span>Water on burning</p>
+        <p class="loop__with"><img class="el-icon" src="img/el/water.png" alt="" width="96" height="96">Water on burning</p>
         <p class="loop__does">Everyone in the cloud misses for three seconds.</p>
       </li>
-      <li class="loop__state" style="--el:#6fbada">Soaked</li>
+      <li class="loop__state" style="--icon:url(../img/el/water.png)">Soaked</li>
       <li class="loop__step">
         <h3>Storm</h3>
-        <p class="loop__with"><span class="swatch" style="--el:#accab2" aria-hidden="true"></span>Wind on soaked</p>
+        <p class="loop__with"><img class="el-icon" src="img/el/wind.png" alt="" width="96" height="96">Wind on soaked</p>
         <p class="loop__does">Lightning jumps between them, up to five times.</p>
       </li>
-      <li class="loop__state" style="--el:#accab2">Airborne</li>
+      <li class="loop__state" style="--icon:url(../img/el/wind.png)">Airborne</li>
       <li class="loop__step">
         <h3>Firestorm</h3>
-        <p class="loop__with"><span class="swatch" style="--el:#f39156" aria-hidden="true"></span>Fire on airborne</p>
+        <p class="loop__with"><img class="el-icon" src="img/el/fire.png" alt="" width="96" height="96">Fire on airborne</p>
         <p class="loop__does">Inside a tornado, the whole tornado catches fire.</p>
       </li>
-      <li class="loop__state loop__state--back" style="--el:#f39156">Burning again</li>
+      <li class="loop__state loop__state--back" style="--icon:url(../img/el/fire.png)">Burning again</li>
     </ol>
     <p class="aside reveal">Earth and Space have their own reactions on the way, and some will stay hidden until you find them.</p>
   </section>
