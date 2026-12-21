@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "title": "Design System: Harshblade",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Charred Ground",
+        "canonical": "#0b0a09",
+        "tonalRamp": [
+          "#151413",
+          "#2b2926",
+          "#4a4540",
+          "#6f665d",
+          "#93877c",
+          "#afa8a1",
+          "#cfccc9",
+          "#eeedec"
+        ]
+      },
+      "ground-raised": {
+        "role": "neutral",
+        "displayName": "Raised Char",
+        "canonical": "#12100e",
+        "tonalRamp": [
+          "#161413",
+          "#2c2926",
+          "#4b453e",
+          "#71665b",
+          "#968779",
+          "#b1a89f",
+          "#d0ccc8",
+          "#eeedec"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#26221e",
+        "tonalRamp": [
+          "#161413",
+          "#2c2926",
+          "#4b453f",
+          "#71665b",
+          "#95877a",
+          "#b1a8a0",
+          "#d0ccc8",
+          "#eeedec"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Bone",
+        "canonical": "#ece6db",
+        "tonalRamp": [
+          "#181511",
+          "#312b21",
+          "#554a35",
+          "#826e4a",
+          "#ab9263",
+          "#beaf92",
+          "#d7cfc1",
+          "#f0eeea"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Stone",
+        "canonical": "#9a9288",
+        "tonalRamp": [
+          "#151414",
+          "#2b2927",
+          "#494541",
+          "#6d675f",
+          "#91887e",
+          "#aea9a2",
+          "#cfccc9",
+          "#eeedec"
+        ]
+      },
+      "ash-grey": {
+        "role": "neutral",
+        "displayName": "Ash Grey",
+        "canonical": "#857e75",
+        "tonalRamp": [
+          "#151414",
+          "#2a2927",
+          "#484542",
+          "#6c6760",
+          "#8f8880",
+          "#ada9a4",
+          "#ceccca",
+          "#eeeded"
+        ]
+      },
+      "ember": {
+        "role": "primary",
+        "displayName": "Ember",
+        "canonical": "#e8452c",
+        "tonalRamp": [
+          "#1d0e0c",
+          "#3d1a14",
+          "#6e271c",
+          "#af301d",
+          "#e4432a",
+          "#e27e6f",
+          "#e7b8b1",
+          "#f5e8e6"
+        ],
+        "note": "Same value as the game's Fire element colour."
+      },
+      "element-wind": {
+        "role": "tertiary",
+        "displayName": "Wind",
+        "canonical": "#9be7b0",
+        "tonalRamp": [
+          "#0e1b11",
+          "#193822",
+          "#256437",
+          "#2e9e4d",
+          "#40ce67",
+          "#7dd495",
+          "#b7e1c3",
+          "#e7f3eb"
+        ],
+        "note": "Fixed game element colour; mechanic-section swatches only."
+      },
+      "element-water": {
+        "role": "tertiary",
+        "displayName": "Water",
+        "canonical": "#3a8dff",
+        "tonalRamp": [
+          "#09131f",
+          "#0f2542",
+          "#113d78",
+          "#0b58c1",
+          "#1375fb",
+          "#619df0",
+          "#aac7ee",
+          "#e4ecf7"
+        ],
+        "note": "Fixed game element colour; mechanic-section swatches only."
+      },
+      "element-earth": {
+        "role": "tertiary",
+        "displayName": "Earth",
+        "canonical": "#d9a441",
+        "tonalRamp": [
+          "#1c170d",
+          "#3a2e18",
+          "#674f23",
+          "#a37829",
+          "#d49f3a",
+          "#d8b779",
+          "#e3d3b5",
+          "#f3efe7"
+        ],
+        "note": "Fixed game element colour; mechanic-section swatches only."
+      },
+      "element-space": {
+        "role": "tertiary",
+        "displayName": "Space",
+        "canonical": "#8b5cf6",
+        "tonalRamp": [
+          "#110b1e",
+          "#201240",
+          "#331773",
+          "#4615b7",
+          "#5f1fef",
+          "#8f68e8",
+          "#c0adeb",
+          "#eae5f6"
+        ],
+        "note": "Fixed game element colour; mechanic-section swatches only."
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Studio name, game title, closing call; wide light caps, trailing tracking cancelled when centred."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Every section heading and the press page title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Reaction names in the loop and press sub-headings."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Premise and scene lines set over the fire; max 30ch, balanced."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Paragraph under a section heading; studio story."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; measure 58 to 70ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, fact terms, dates, kinds, filters, buttons (0.8rem), footer; uppercase."
+      }
+    },
+    "lightRamp": {
+      "name": "pyre-blackbody",
+      "purpose": "Fire shader colour by temperature (atmosphere.js ramp()).",
+      "stops": [
+        {
+          "at": "0.00-0.22",
+          "rgb": "0.40, 0.04, 0.01"
+        },
+        {
+          "at": "0.18-0.45",
+          "rgb": "0.86, 0.20, 0.03"
+        },
+        {
+          "at": "0.40-0.68",
+          "rgb": "1.00, 0.52, 0.12"
+        },
+        {
+          "at": "0.64-0.88",
+          "rgb": "1.00, 0.84, 0.52"
+        },
+        {
+          "at": "0.86-1.00",
+          "rgb": "1.00, 0.97, 0.90"
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "name": "legibility-halo",
+        "value": "text-shadow: 0 2px 30px rgba(0, 0, 0, 0.95)",
+        "purpose": "Statement lines set directly over the fire only."
+      },
+      {
+        "name": "nav-glass",
+        "value": "background: rgba(11, 10, 9, 0.86); backdrop-filter: blur(10px); border-bottom: 1px solid #26221e",
+        "purpose": "Nav once scrolled past 60% of the viewport."
+      },
+      {
+        "name": "opening-glow",
+        "value": "radial-gradient(closest-side, rgba(214, 84, 32, 0.2), rgba(150, 40, 12, 0.08) 55%, transparent)",
+        "purpose": "Breathing warm light below the opening title (7s cycle)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The only easing curve; expo-out, no overshoot."
+      },
+      {
+        "name": "hover",
+        "value": "0.3s to 0.35s",
+        "purpose": "Colour and border changes on links, toggles, buttons."
+      },
+      {
+        "name": "nav",
+        "value": "0.6s",
+        "purpose": "Nav background and wordmark fade."
+      },
+      {
+        "name": "reveal",
+        "value": "0.9s; opacity 0.25 to 1, translateY 8px",
+        "purpose": "Sections entering view."
+      },
+      {
+        "name": "resolve",
+        "value": "0.9s; opacity 0 to 1, translateY 14px, blur 8px to 0",
+        "purpose": "Scene lines over the fire."
+      },
+      {
+        "name": "breathe",
+        "value": "7s ease-in-out infinite",
+        "purpose": "Opening glow."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "loop-vertical",
+        "value": "1080px"
+      },
+      {
+        "name": "tablet",
+        "value": "860px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "The one primary action in a view; bone fill turning ember on hover.",
+      "html": "<a class=\"ds-btn ds-btn-solid\" href=\"#\">Follow development</a>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-btn{display:inline-flex;align-items:center;min-height:48px;padding:0.8rem 1.6rem;font-family:var(--face);font-size:0.8rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;border-radius:0;transition:background-color 0.35s var(--ease),color 0.35s var(--ease),border-color 0.35s var(--ease);} .ds-btn-solid{background:var(--text);color:var(--bg);} .ds-btn-solid:hover{background:var(--ember);color:var(--bg);} .ds-btn:focus-visible{outline:1px solid var(--text);outline-offset:4px;}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "An action that is not live yet; hairline outline, stone text, no hover.",
+      "html": "<span class=\"ds-btn ds-btn-quiet\" aria-disabled=\"true\">Steam wishlist opens soon</span>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-btn{display:inline-flex;align-items:center;min-height:48px;padding:0.8rem 1.6rem;font-family:var(--face);font-size:0.8rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;border:1px solid transparent;border-radius:0;background:var(--bg);} .ds-btn-quiet{color:var(--muted);border-color:var(--line);cursor:default;}"
+    },
+    {
+      "name": "Filter Toggles",
+      "kind": "chip",
+      "refersTo": "filter-toggle",
+      "description": "Journal filter; pressed state gains bone text and a hairline border.",
+      "html": "<div class=\"ds-filter\" role=\"group\"><button type=\"button\" aria-pressed=\"true\">All</button><button type=\"button\" aria-pressed=\"false\">Built</button><button type=\"button\" aria-pressed=\"false\">Broken</button><button type=\"button\" aria-pressed=\"false\">Cut</button></div>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-filter{display:flex;gap:0.25rem;background:var(--bg);padding:1rem;} .ds-filter button{min-height:40px;padding:0.5rem 0.9rem;font-family:var(--face);font-size:0.75rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:0;cursor:pointer;transition:color 0.3s var(--ease),border-color 0.3s var(--ease);} .ds-filter button:hover{color:var(--text);} .ds-filter button[aria-pressed=\"true\"]{color:var(--text);border-color:var(--line);} .ds-filter button:focus-visible{outline:1px solid var(--text);outline-offset:4px;}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Scrolled state: blurred ground, hairline border, wide-caps wordmark, stone label links.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav-mark\" href=\"#\">Harshblade</a><nav><a href=\"#\">Unpyred</a><a href=\"#\">Studio</a><a href=\"#\">Journal</a><a href=\"#\">Press</a></nav></header>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-nav{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 2rem;background:rgba(11,10,9,0.86);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-family:var(--face);color:var(--text);} .ds-nav a{text-decoration:none;color:inherit;} .ds-nav-mark{font-stretch:125%;font-size:0.95rem;letter-spacing:0.22em;text-transform:uppercase;} .ds-nav nav{display:flex;gap:2.5rem;} .ds-nav nav a{color:var(--muted);font-size:0.75rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;padding:0.4rem 0;transition:color 0.3s var(--ease);} .ds-nav nav a:hover{color:var(--text);} .ds-nav a:focus-visible{outline:1px solid var(--text);outline-offset:4px;}"
+    },
+    {
+      "name": "Section Heading and Lede",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Wide light caps heading over a stone lede.",
+      "html": "<div class=\"ds-sec\"><h2 class=\"ds-heading\">Set it up. Cash it in.</h2><p class=\"ds-lede\">Every element leaves a mark on an enemy. Hit that mark with the right second element and the two react.</p></div>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-sec{background:var(--bg);color:var(--text);font-family:var(--face);padding:2rem;} .ds-heading{margin:0;font-stretch:125%;font-weight:300;font-size:clamp(1.55rem,3.3vw,2.75rem);line-height:1.15;letter-spacing:0.06em;text-transform:uppercase;text-wrap:balance;} .ds-lede{margin:1.5rem 0 0;max-width:56ch;color:var(--muted);font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.65;}"
+    },
+    {
+      "name": "Element Row",
+      "kind": "custom",
+      "refersTo": "element-swatch",
+      "description": "Mechanic section only: hairline-divided columns with a 9px round element swatch.",
+      "html": "<ul class=\"ds-el\"><li style=\"--el:#e8452c\"><span class=\"ds-sw\"></span>Fire<small>Burning</small></li><li style=\"--el:#9be7b0\"><span class=\"ds-sw\"></span>Wind<small>Airborne</small></li><li style=\"--el:#3a8dff\"><span class=\"ds-sw\"></span>Water<small>Soaked</small></li></ul>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-el{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg);color:var(--text);font-family:var(--face);} .ds-el li{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:0.75rem;padding:1.5rem 1rem 1.5rem 0;font-stretch:112%;font-weight:300;font-size:1.4rem;} .ds-el li+li{padding-left:1.25rem;border-left:1px solid var(--line);} .ds-sw{width:9px;height:9px;border-radius:50%;background:var(--el);align-self:center;} .ds-el small{grid-column:2;font-stretch:100%;font-size:0.82rem;font-weight:400;color:var(--muted);margin-top:0.2rem;}"
+    },
+    {
+      "name": "Journal Row",
+      "kind": "custom",
+      "refersTo": "body",
+      "description": "Ruled row: tabular date, bone lead phrase, right-aligned kind tag.",
+      "html": "<ol class=\"ds-entries\"><li><time>17 Dec</time><p><strong>Fire that is fire.</strong> A combustion simulation, coloured by temperature.</p><span class=\"ds-kind\">Built</span></li><li class=\"ds-cut\"><time>21 Dec</time><p><strong>Floating.</strong> Built, then cut.</p><span class=\"ds-kind\">Cut</span></li></ol>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-entries{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);background:var(--bg);font-family:var(--face);} .ds-entries li{display:grid;grid-template-columns:7rem 1fr 6rem;gap:1.5rem;align-items:baseline;padding:1.3rem 0;border-bottom:1px solid var(--line);} .ds-entries p{margin:0;color:var(--muted);line-height:1.65;} .ds-entries strong{color:var(--text);font-weight:400;} .ds-entries time,.ds-kind{font-size:0.75rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint);font-variant-numeric:tabular-nums;} .ds-kind{text-align:right;} .ds-cut strong{text-decoration:line-through;text-decoration-color:var(--faint);text-decoration-thickness:1px;}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "body",
+      "description": "Hairline underline at rest, ember underline on hover.",
+      "html": "<p class=\"ds-mail\">Press, creators and everyone else: <a href=\"#\">contact@harshblade.com</a></p>",
+      "css": ":host{--bg:#0b0a09;--bg-2:#12100e;--line:#26221e;--text:#ece6db;--muted:#9a9288;--faint:#857e75;--ember:#e8452c;--face:'Archivo','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(0.16,1,0.3,1);} .ds-mail{margin:0;padding:1.5rem;background:var(--bg);color:var(--muted);font-family:var(--face);} .ds-mail a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line);transition:border-color 0.3s var(--ease);} .ds-mail a:hover{border-color:var(--ember);} .ds-mail a:focus-visible{outline:1px solid var(--text);outline-offset:4px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "One Live Fire",
+    "overview": "**Creative North Star: \"One Live Fire\"**\n\nA near-black screen, a great deal of space, very few words set large, and the only warmth on the page is light: a fire made in code, its embers, and the ash it throws up. The system is a film studio's restraint. Everything static is bone, stone and hairline on a warm black ground; everything coloured is either flame light or a single ember-red accent used for intent.\n\nDensity is low and deliberate. Sections are separated by tall breathing room rather than by boxes, and structure is carried by 1px hairlines and a wide, light, tracked display voice in capitals. Motion is slow: copy resolves out of a soft blur, ash drifts upward, the glow breathes. Nothing bounces.\n\nThe confirmed anti-reference is the rejected matchbox-label world; nothing from it carries into this system. Indie key-art templates with rows of feature cards are equally out.",
+    "keyCharacteristics": [
+      "Warm near-black ground, bone text, stone secondary text, hairline rules.",
+      "One typeface, Archivo, used at two widths: 125% wide light caps for display, normal width for reading.",
+      "Colour comes from light (the pyre shader, embers, the opening glow) and from one ember accent for intent.",
+      "Element colours appear only in the mechanic section, as small round swatches.",
+      "Square corners everywhere; no cards, badges, textures or drop shadows.",
+      "Slow fades out of blur on an expo-out curve; full stillness under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Light-Is-Colour Rule",
+        "body": "Chromatic colour on the page is emitted light (the pyre shader's blackbody ramp, embers, the opening glow at about 20% opacity) or the ember accent. Static surfaces stay neutral.",
+        "section": "colors"
+      },
+      {
+        "name": "The Elements-Stay-Home Rule",
+        "body": "The five element colours live in the mechanic section only, as small round swatches. They never become a palette for the rest of the site.",
+        "section": "colors"
+      },
+      {
+        "name": "The Wide-Caps-Are-Light Rule",
+        "body": "Anything set at 125% width is uppercase, tracked at least 0.04em, and weight 300 or lighter. Width never pairs with bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Archivo carries every role. Hierarchy comes from width, weight, size and case, never from a second face.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Lift Rule",
+        "body": "No box shadows on any element. If something needs separation, give it a hairline or more space.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the ground `ground` and let colour arrive as light: shader, embers, glow.",
+      "Do use `ember` only for intent: hover on the primary action, link underlines on hover, list markers, the caret.",
+      "Do set display and headings in Archivo at 125% width, weight 300 or lighter, uppercase, tracked 0.04em to 0.12em, with the trailing tracking cancelled when centred.",
+      "Do separate things with 1px `hairline` rules and `spacing.section` of space.",
+      "Do fade content in from blur on the expo-out curve, and keep every state legible with motion off.",
+      "Do let empty media slots hide themselves until real in-game capture exists."
+    ],
+    "donts": [
+      "Don't bring back anything from the matchbox-label world: its colours, fonts, label framing or structure.",
+      "Don't build feature cards, boxes, badges, pills or textured panels; this world has no containers.",
+      "Don't use the element colours outside the mechanic section, or as anything larger than a swatch.",
+      "Don't round corners, other than the circular element swatch.",
+      "Don't add box shadows or lift on hover.",
+      "Don't add a second typeface or set wide caps in a bold weight.",
+      "Don't use bounce, spring or overshoot easing."
+    ]
+  }
+}

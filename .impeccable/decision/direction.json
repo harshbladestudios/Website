@@ -1,0 +1,127 @@
+{
+  "title": "Choose the visual world for harshblade.com",
+  "question": "The roll assigned the Matchbox Label Album. Keep it, take my pick or the standard, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Matchbox Label Album",
+      "kicker": "THE ROLL",
+      "lineage": "Sivakasi litho matchbox labels and the collectors who hoard them",
+      "thesis": "Your obsession as a collector's album: every build, bug and cut printed as a numbered match label. Strike the box, and the game lights up.",
+      "palette": ["#161413", "#E8452C", "#D9A441", "#3A8DFF", "#EDE6D6"],
+      "materials": ["litho spot inks on black label stock", "slight misregistration", "die-cut label frames", "striker-strip grit"],
+      "viewport": "One huge matchbox face fills the screen: HARSHBLADE across the brand banner, your photo inside the label's cartouche, 'No. 001 · UNPYRED' as the series number. The striker strip down the edge is the signature interaction: drag (or tap) to strike, and a real canvas flame catches and burns the page down into the Unpyred section. Follow buttons are printed as the box's tear-off tabs.",
+      "risk": "Matchbox art often carries deities and slogans; we keep only the form (frames, banners, numbered series). It reads as kitsch if the type is timid or the inks turn cheerful, so the dark stock is what ties it to the game.",
+      "raised": [
+        {"from": "challenger-alphabet-storm", "raise": "The HARSHBLADE and UNPYRED wordmarks behave as material: struck letters char, curl and smoke instead of fading."},
+        {"from": "challenger-deep-dive", "raise": "One vertical axis rules the album: the build log runs down a single dated spine from 10 Dec 2026, and every label hangs from its date."},
+        {"from": "challenger-parametric", "raise": "One seed drives the inks: choosing an element re-inks every label, button and rule on the page in that element's colour."},
+        {"from": "challenger-massin", "raise": "Type size carries volume: the workshop notes shout and mutter at the size they were felt."},
+        {"from": "challenger-nixie", "raise": "Numbers are fixed positions: every label carries a tabular series number and build version in the same slot."},
+        {"from": "challenger-datamatics", "raise": "Total palette commitment: five spot inks plus stock, with no gradients, glows or greys outside the litho."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Xerox-Shop Notes",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "photocopied night-before-exam notes from the college xerox shop",
+      "thesis": "The studio as a stapled stack of photocopied notes: toner-grey pages with one highlighter colour, exactly the game's rule of a grey world with one saturated element.",
+      "palette": ["#0D0D0D", "#2B2B2A", "#F2F2F0", "#E8452C"],
+      "materials": ["toner grain", "staples", "highlighter strokes", "skewed copies"],
+      "viewport": "A stapled stack with the top sheet titled 'Harshblade: Unit 1, Unpyred'. Your photo is photocopied in the margin, the key lines are highlighted in the element colour, and the Follow links are written as margin notes.",
+      "risk": "Paper-notes dev portfolios are familiar ground, and grey and white can read as low energy. It's also a common landing spot for this kind of brief."
+    },
+    {
+      "id": "challenger-alphabet-storm",
+      "kind": "challenger",
+      "catalogId": "dream-surreal-impossible-worlds-alphabet-storm",
+      "label": "Alphabet Storm",
+      "verdict": "declined",
+      "lineage": "letters as weather",
+      "palette": ["#FFFFFF", "#0A0A0A", "#B8BEC6"],
+      "materials": ["monumental grotesk as matter"],
+      "case": "Fused, the game's words become weather, but players don't recognise themselves in it and the game gets lost.",
+      "kept": "Type behaving as material.",
+      "hero": "https://impeccable.style/worlds/cards/dream-surreal-impossible-worlds-alphabet-storm-hero.webp"
+    },
+    {
+      "id": "challenger-deep-dive",
+      "kind": "challenger",
+      "catalogId": "rivers-tides-ocean-depths-mesophotic-deep-dive",
+      "label": "Mesophotic Deep Dive",
+      "verdict": "declined",
+      "lineage": "technical dive profiles",
+      "palette": ["#06142B", "#E9EEF2", "#3FD0E0"],
+      "materials": ["depth axis", "marine snow"],
+      "case": "Descending from the studio into the ghat works as a scroll, but it's an ocean, a world unrelated to this game.",
+      "kept": "One vertical axis governing all content.",
+      "hero": "https://impeccable.style/worlds/cards/rivers-tides-ocean-depths-mesophotic-deep-dive-hero.webp"
+    },
+    {
+      "id": "challenger-parametric",
+      "kind": "challenger",
+      "catalogId": "generative-parametric-identity",
+      "label": "Parametric Identity",
+      "verdict": "declined",
+      "lineage": "seed-driven brand systems",
+      "palette": ["#F4F4F2", "#1B1B1B", "#6A5AE0"],
+      "materials": ["flat vector", "live reseeding"],
+      "case": "An element seed re-inking the brand is clever, but it reads as a tech startup, not a solo game dev.",
+      "kept": "One seed driving the whole palette.",
+      "hero": "https://impeccable.style/worlds/cards/generative-parametric-identity-hero.webp"
+    },
+    {
+      "id": "challenger-massin",
+      "kind": "challenger",
+      "catalogId": "massin-stage-page",
+      "label": "Massin Stage Page",
+      "verdict": "declined",
+      "lineage": "typeset performance",
+      "palette": ["#FFFFFF", "#0B0B0B", "#E8452C"],
+      "materials": ["stamp prints", "colliding type"],
+      "case": "The dev and the game arguing in type is fun, but it buries what the game is.",
+      "kept": "Type size as volume.",
+      "hero": "https://impeccable.style/worlds/cards/massin-stage-page-hero.webp"
+    },
+    {
+      "id": "challenger-nixie",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-nixie-laboratory-counter",
+      "label": "Nixie Counter",
+      "verdict": "declined",
+      "lineage": "lab instruments",
+      "palette": ["#111111", "#FF7A1A", "#7C7C7C"],
+      "materials": ["glass tubes", "steel chassis"],
+      "case": "Glowing build counters suit a dev, but you didn't pick live numbers, and it's an instrument costume.",
+      "kept": "Numbers in fixed positions.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-nixie-laboratory-counter-hero.webp"
+    },
+    {
+      "id": "challenger-datamatics",
+      "kind": "challenger",
+      "catalogId": "ikeda-datamatics",
+      "label": "Datamatics",
+      "verdict": "declined",
+      "lineage": "data-sublime installations",
+      "palette": ["#000000", "#FFFFFF"],
+      "materials": ["barcode fields", "sine lattice"],
+      "case": "Strobing data-art is cold, and it can't carry fire, a person or a story.",
+      "kept": "Total palette commitment.",
+      "hero": "https://impeccable.style/worlds/cards/ikeda-datamatics-hero.webp"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The indie game studio standard",
+    "thesis": "The dark key-art site, executed well: a full-bleed game image, logo, trailer, a Follow or Wishlist button, three feature cards, a studio blurb and a press link.",
+    "palette": ["#0D0D0F", "#F5F5F5", "#E8452C"],
+    "materials": ["full-bleed screenshots", "clean grid"],
+    "viewport": "A full-bleed capture from the game with the Unpyred logo, a trailer button and a Follow button.",
+    "risk": "Looks like every indie studio site, and needs strong captures you don't have yet."
+  }
+}
