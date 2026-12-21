@@ -212,7 +212,7 @@ Quiet, square and lettered like a title card.
 - Term in label type over a value, rows separated by 1px hairlines, no fills. Journal rows carry tabular-number dates in `ash-grey`, a `bone` lead phrase in the text, and a right-aligned kind tag; cut entries strike the lead phrase with a 1px `ash-grey` line.
 
 ### Media Slots
-- `ground-raised` frame (16:9 with a hairline border for captures, 4:5 for the portrait, which renders greyscale). A slot whose file is missing hides itself or the whole section rather than showing a placeholder image.
+- `ground-raised` frame (16:9 with a hairline border for captures, 4:5 for the portrait, shown in full colour by the developer's choice). A slot whose file is missing hides itself or the whole section rather than showing a placeholder image.
 
 ### The Pyre (signature)
 - A full-bleed WebGL fire: domain-warped noise shaped into flame, coloured by a blackbody ramp (deep red to orange to yellow-white), a cracked glowing bed, charred wood with ember rim light, and embers rising. Paired on the opening with a 2D canvas of drifting ash (bone-grey flakes, about 7% warm embers with a soft glow). Both pause off screen and hold one still frame under reduced motion.

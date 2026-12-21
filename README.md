@@ -20,7 +20,7 @@ Drop files into `docs/img/` with these exact names. The placeholders disappear b
 
 | File | What | Size |
 |---|---|---|
-| `harsh.jpg` | Your photo, beside "Harshblade is one person." (shown in black and white) | 4:5 portrait, about 960×1200 |
+| `harsh.jpg` | Your photo, beside "Harshblade is one person." | 4:5 portrait, about 960×1200 |
 | `capture-firestorm.jpg` | In-game capture (Capture Kit Shot 01) | 1920×1080 |
 | `firstlook.mp4` (optional) | A 10–20 s in-game clip for First look: muted, looping, H.264, under about 5 MB. The JPEG above is its poster frame | 1920×1080 or 1280×720 |
 | `firstlook-portrait.mp4` and `capture-firestorm-portrait.jpg` | The vertical cut and its still, shown on phones (640px wide and under) | 1080×1920 |
