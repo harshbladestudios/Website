@@ -137,7 +137,7 @@ A warm monochrome of charred black, bone and stone, lit by one ember.
 - **Hairline** (`hairline`): every 1px rule and border: section rules, list dividers, the quiet button's outline, link underlines at rest.
 - **Bone** (`bone`): primary text and the solid button's fill. Also the selection background and focus outline.
 - **Stone** (`stone`): secondary copy: ledes, studio paragraphs, nav links at rest, labels, the premise line.
-- **Ash Grey** (`ash-grey`): tertiary text: journal dates and kinds, asides, the footer, unavailable links ("Discord, soon").
+- **Ash Grey** (`ash-grey`): tertiary text: journal dates and kinds, asides, the footer, unavailable links ("Steam, soon").
 
 ### Named Rules
 **The Light-Is-Colour Rule.** Chromatic colour on the page is emitted light (the pyre shader's blackbody ramp, embers, the opening glow at about 20% opacity) or the ember accent. Static surfaces stay neutral.

@@ -30,7 +30,7 @@ The website of **Harshblade**, a one-person game studio in India, and of its fir
 
 ## Operating Context
 
-- The studio's social accounts, all `harshblade`, are the main channels: YouTube and Instagram exist; X, Bluesky, Reddit (`u/HarshbladeDev`) and Discord are pending.
+- The studio's social accounts, all `harshblade`, are the main channels: YouTube, Instagram and Discord (`harshblade.com/discord`) exist; X, Bluesky and Reddit (`u/HarshbladeDev`) are pending.
 - Contact is `contact@harshblade.com`, which forwards to the developer's Gmail through ImprovMX.
 - There is no Steam page yet. Until it exists, the main call to action is to follow on the socials or join Discord.
 - A weekly clip schedule (Mon, Wed, Fri) runs from 22 Dec 2026, so the site gets new captures over time.

@@ -30,7 +30,7 @@ Keep each image under about 300 KB (JPEG, quality 80) so the site loads fast on 
 
 Some changes need a small HTML edit. Ask Claude:
 - the Steam link, once the page is live
-- turning on Discord
+- changing the Discord invite (it lives only in `docs/discord/index.html`, behind `harshblade.com/discord`)
 - adding a press screenshots and logo download section
 
 ## Publish on GitHub Pages
