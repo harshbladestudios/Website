@@ -152,7 +152,7 @@ A warm monochrome of charred black, bone and stone, lit by one ember.
 **Character:** One variable family stretched two ways. Wide, light, generously tracked capitals give the cinematic title-card voice; the same family at normal width and 400 keeps reading plain and warm.
 
 ### Hierarchy
-- **Display** (250, clamp 2.4rem to 6rem, line-height 1, tracking 0.08em, uppercase, wide): the studio name, the game title (300, tracking 0.12em) and the closing "Follow the work." (clamp 2.2rem to 5rem, tracking 0.04em). Trailing tracking is cancelled with a negative right margin equal to the tracking so centred caps sit optically centred.
+- **Display** (250, clamp 2.4rem to 6rem, line-height 1, tracking 0.08em, uppercase, wide): the studio name and the closing "Follow the work." (clamp 2.2rem to 5rem, tracking 0.04em). Trailing tracking is cancelled with a negative right margin equal to the tracking so centred caps sit optically centred.
 - **Headline** (300, clamp 1.55rem to 2.75rem, line-height 1.15, tracking 0.06em, uppercase, wide, balanced): every section heading, and the press page title.
 - **Title** (300, clamp 1.15rem to 1.6rem, line-height 1.3, tracking 0.08em, uppercase, wide): reaction names in the loop and press sub-headings.
 - **Statement** (300, clamp 1.35rem to 2.15rem, line-height 1.35, normal width, max 30ch, balanced): the premise and the scene lines that resolve over the fire.
@@ -213,6 +213,9 @@ Quiet, square and lettered like a title card.
 
 ### Media Slots
 - `ground-raised` frame (16:9 with a hairline border for captures, 4:5 for the portrait, shown in full colour by the developer's choice). A slot whose file is missing hides itself or the whole section rather than showing a placeholder image.
+
+### Unpyred Logo
+- The game title over the fire is the carved Unpyred logo (`img/unpyred-logo.webp`), up to 44rem wide, with one soft dark shadow so it reads over the flame. It is the only place the serif logo appears on the page; Archivo still carries all text. The burning Y is the tab icon.
 
 ### The Pyre (signature)
 - A full-bleed WebGL fire: domain-warped noise shaped into flame, coloured by a blackbody ramp (deep red to orange to yellow-white), a cracked glowing bed, charred wood with ember rim light, and embers rising. Paired on the opening with a 2D canvas of drifting ash (bone-grey flakes, about 7% warm embers with a soft glow). Both pause off screen and hold one still frame under reduced motion.

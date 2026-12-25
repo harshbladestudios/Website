@@ -24,7 +24,8 @@ Drop files into `docs/img/` with these exact names. The placeholders disappear b
 | `capture-firestorm.jpg` | In-game capture (Capture Kit Shot 01) | 1920×1080 |
 | `firstlook.mp4` (optional) | A 10–20 s in-game clip for First look: muted, looping, H.264, under about 5 MB. The JPEG above is its poster frame | 1920×1080 or 1280×720 |
 | `firstlook-portrait.mp4` and `capture-firestorm-portrait.jpg` | The vertical cut and its still, shown on phones (640px wide and under) | 1080×1920 |
-| `og.png` (already made) | The share image link previews show. Rebuild it from `tools/og-image.html` | 1200×630 |
+| `og-unpyred.jpg` (already made) | The share image link previews show: the ghat render with the Unpyred logo. `og.png` is the old one, kept for links already shared. Give a new image a new name, or apps keep showing the old one | 1200×630 |
+| `unpyred-logo.webp`, `icon-64.png`, `icon-180.png`, `logo/` | The game title, the tab and phone icons, and the press downloads. All come from `unpyred/Docs/Marketing/Logo` | |
 
 Keep each image under about 300 KB (JPEG, quality 80) so the site loads fast on mobile data.
 
