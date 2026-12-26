@@ -154,7 +154,7 @@ A warm monochrome of charred black, bone and stone, lit by one ember.
 ### Hierarchy
 - **Display** (250, clamp 2.4rem to 6rem, line-height 1, tracking 0.08em, uppercase, wide): the studio name and the closing "Follow the work." (clamp 2.2rem to 5rem, tracking 0.04em). Trailing tracking is cancelled with a negative right margin equal to the tracking so centred caps sit optically centred.
 - **Headline** (300, clamp 1.55rem to 2.75rem, line-height 1.15, tracking 0.06em, uppercase, wide, balanced): every section heading, and the press page title.
-- **Title** (300, clamp 1.15rem to 1.6rem, line-height 1.3, tracking 0.08em, uppercase, wide): reaction names in the loop and press sub-headings.
+- **Title** (300, clamp 1.15rem to 1.6rem, line-height 1.3, tracking 0.08em, uppercase, wide): reaction names and press sub-headings.
 - **Statement** (300, clamp 1.35rem to 2.15rem, line-height 1.35, normal width, max 30ch, balanced): the premise and the scene lines that resolve over the fire.
 - **Lede** (400, clamp 1.05rem to 1.2rem, line-height 1.65, max 56 to 64ch): the paragraph under a section heading and the studio story.
 - **Body** (400, 1.0625rem, line-height 1.65): everything else; measure capped at 58 to 70ch.
@@ -171,9 +171,9 @@ Content sits in a centred column of `min(1320px, 100% - 2 * gutter)`, with a flu
 
 The opening is a full `100svh` centred title card. The Unpyred scene is a sticky `100svh` stage on a `420svh` scroll track: the fire fills the stage, the title sits about 13svh from the top, and one statement line at a time resolves around 37svh. Without JavaScript the track collapses and the lines stack statically.
 
-Grids are flat and ruled: three fact columns under a top rule, five element columns divided by vertical hairlines, a seven-track reaction loop with chevron-tipped rules, and a journal of three-column rows (7rem date, text, 6rem kind) separated by hairlines. The studio and press pages use a two-column split (roughly 0.75fr to 1.25fr) that collapses to one column.
+Grids are flat and ruled: three fact columns under a top rule, five element columns divided by vertical hairlines, three reaction columns, each under its own top rule, and a journal of three-column rows (7rem date, text, 6rem kind) separated by hairlines. The studio and press pages use a two-column split (roughly 0.75fr to 1.25fr) that collapses to one column.
 
-Breakpoints: at 1080px the loop goes vertical with a left hairline; at 860px elements go to two columns and two-column splits collapse; at 640px facts stack, journal rows reflow to date and kind over text, two nav links drop, and display tracking tightens.
+Breakpoints: at 1080px the reactions stack with a left hairline; at 860px elements go to two columns and two-column splits collapse; at 640px facts stack, journal rows reflow to date and kind over text, two nav links drop, and display tracking tightens.
 
 ## Elevation & Depth
 

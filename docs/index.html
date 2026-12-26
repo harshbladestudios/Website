@@ -151,7 +151,7 @@
   <!-- How fights work -->
   <section class="mechanic" id="mechanic" aria-labelledby="mechanic-title">
     <h2 id="mechanic-title" class="heading reveal">Set it up. Cash it in.</h2>
-    <p class="lede reveal">Every element leaves a mark on an enemy. Hit that mark with the right second element and the two react, and each reaction leaves a new mark. Every hit sets up the next.</p>
+    <p class="lede reveal">Aakar's attacks leave an element's mark on an enemy, up to three times over. A skill of a different element sets the mark off, and the two react. The more he marked, the harder it hits.</p>
 
     <ul class="elements reveal" aria-label="The five elements">
       <li><img class="el-icon" src="img/el/fire.png" alt="" width="96" height="96">Fire<small>Burning</small></li>
@@ -161,28 +161,24 @@
       <li><img class="el-icon" src="img/el/space.png" alt="" width="96" height="96">Space<small>Weightless</small></li>
     </ul>
 
-    <ol class="loop reveal" aria-label="The reaction loop">
-      <li class="loop__state" style="--icon:url(../img/el/fire.png)">Burning</li>
+    <ul class="loop reveal" aria-label="Three of the reactions">
       <li class="loop__step">
         <h3>Steam</h3>
-        <p class="loop__with"><img class="el-icon" src="img/el/water.png" alt="" width="96" height="96">Water on burning</p>
-        <p class="loop__does">Everyone in the cloud misses for three seconds.</p>
+        <p class="loop__with"><img class="el-icon" src="img/el/fire.png" alt="" width="96" height="96">Fire mark, <img class="el-icon" src="img/el/water.png" alt="" width="96" height="96">water skill</p>
+        <p class="loop__does">Enemies inside the cloud can't see, so they miss.</p>
       </li>
-      <li class="loop__state" style="--icon:url(../img/el/water.png)">Soaked</li>
       <li class="loop__step">
         <h3>Storm</h3>
-        <p class="loop__with"><img class="el-icon" src="img/el/wind.png" alt="" width="96" height="96">Wind on soaked</p>
-        <p class="loop__does">Lightning jumps between them, up to five times.</p>
+        <p class="loop__with"><img class="el-icon" src="img/el/water.png" alt="" width="96" height="96">Water mark, <img class="el-icon" src="img/el/wind.png" alt="" width="96" height="96">wind skill</p>
+        <p class="loop__does">Lightning jumps from one soaked enemy to the next.</p>
       </li>
-      <li class="loop__state" style="--icon:url(../img/el/wind.png)">Airborne</li>
       <li class="loop__step">
         <h3>Firestorm</h3>
-        <p class="loop__with"><img class="el-icon" src="img/el/fire.png" alt="" width="96" height="96">Fire on airborne</p>
-        <p class="loop__does">Inside a tornado, the whole tornado catches fire.</p>
+        <p class="loop__with"><img class="el-icon" src="img/el/wind.png" alt="" width="96" height="96">Wind mark, <img class="el-icon" src="img/el/fire.png" alt="" width="96" height="96">fire skill</p>
+        <p class="loop__does">Set off inside a tornado, the whole tornado catches fire.</p>
       </li>
-      <li class="loop__state loop__state--back" style="--icon:url(../img/el/fire.png)">Burning again</li>
-    </ol>
-    <p class="aside reveal">Earth and Space have their own reactions on the way, and some will stay hidden until you find them. <a href="unpyred/">More about Unpyred</a></p>
+    </ul>
+    <p class="aside reveal">Any two of the five react. I'd rather you found the rest yourself. <a href="unpyred/">More about Unpyred</a></p>
   </section>
 
   <!-- First look: real footage only -->
