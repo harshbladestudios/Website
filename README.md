@@ -47,6 +47,16 @@ Some changes need a small HTML edit. Ask Claude:
    - **Leave the MX and TXT records for ImprovMX alone.** They keep `contact@harshblade.com` working.
 6. Wait for DNS to update (minutes to a few hours). Then, back in GitHub Pages, tick **Enforce HTTPS**.
 
+## Search and AI answers
+
+- `docs/unpyred/index.html` is the page meant to answer "Unpyred". The home page answers "Harshblade".
+- Each page has a canonical link and a JSON-LD block (studio, website, game). When a fact changes, change the visible text and the JSON-LD together.
+- When the Steam page is live: add its link to `sameAs` in the game's JSON-LD on both pages, and update the Unpyred page's questions.
+- `docs/sitemap.xml`: add new pages, and update `lastmod` only when a page really changes.
+- `docs/8ebeee4ea5d77b107432b21c92855371.txt` is the IndexNow key, which lets Bing be told about changes. It is meant to be public. Don't delete it.
+- There is no `llms.txt` on purpose: Google says it doesn't use one.
+- Google Search Console needs the site owner to verify it. Its **Settings > Search generative AI** must stay on **Include**.
+
 ## Fonts
 
 The site loads Alfa Slab One, Big Shoulders Display and Hind from Google Fonts, all under the SIL Open Font License. Self-hosting them in `docs/fonts/` would make the site faster and more private, but that means downloading the font files first.

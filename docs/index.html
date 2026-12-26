@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Harshblade · an independent game studio of one</title>
+<title>Harshblade · Indie game studio making Unpyred</title>
 <meta name="description" content="Harshblade is a one-person game studio in India. Now making Unpyred, a third-person elemental action roguelite: a man whose funeral pyre refused to burn him.">
+<link rel="canonical" href="https://harshblade.com/">
 <meta name="theme-color" content="#0b0a09">
 <meta property="og:title" content="Harshblade · now making Unpyred">
 <meta property="og:description" content="An independent game studio of one, in India. His funeral pyre refused to burn him.">
+<meta property="og:site_name" content="Harshblade">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://harshblade.com/">
 <meta property="og:image" content="https://harshblade.com/img/og-unpyred.jpg">
@@ -15,6 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Unpyred logo over the river ghat at night. Aakar stands with his back to us, fire glowing through the cracks in his arms, facing a burning pyre.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@harshbladedev">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&display=swap" rel="stylesheet">
@@ -22,6 +25,71 @@
 <link rel="icon" href="img/icon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://harshblade.com/#website",
+   "name": "Harshblade",
+   "alternateName": [
+    "Harshblade Studios",
+    "harshblade.com"
+   ],
+   "url": "https://harshblade.com/",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://harshblade.com/#studio"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://harshblade.com/#studio",
+   "name": "Harshblade",
+   "alternateName": "Harshblade Studios",
+   "url": "https://harshblade.com/",
+   "logo": "https://harshblade.com/img/icon-180.png",
+   "email": "contact@harshblade.com",
+   "description": "Harshblade is an independent game studio of one person in India, making the third-person elemental action roguelite Unpyred.",
+   "founder": {
+    "@type": "Person",
+    "name": "Harsh"
+   },
+   "location": {
+    "@type": "Country",
+    "name": "India"
+   },
+   "sameAs": [
+    "https://www.youtube.com/@harshblade",
+    "https://www.instagram.com/harshbladestudios/",
+    "https://x.com/harshbladedev"
+   ]
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://harshblade.com/unpyred/#game",
+   "name": "Unpyred",
+   "url": "https://harshblade.com/unpyred/",
+   "description": "Unpyred is a third-person elemental action roguelite for PC. A man whose funeral pyre refused to burn him fights the hunters who call him a monster, using the five elements.",
+   "image": "https://harshblade.com/img/og-unpyred.jpg",
+   "screenshot": "https://harshblade.com/img/capture-firestorm.jpg",
+   "genre": [
+    "Action roguelite",
+    "Third-person action"
+   ],
+   "gamePlatform": "PC",
+   "playMode": "https://schema.org/SinglePlayer",
+   "author": {
+    "@id": "https://harshblade.com/#studio"
+   },
+   "publisher": {
+    "@id": "https://harshblade.com/#studio"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#unpyred">Skip to Unpyred</a>
@@ -114,7 +182,7 @@
       </li>
       <li class="loop__state loop__state--back" style="--icon:url(../img/el/fire.png)">Burning again</li>
     </ol>
-    <p class="aside reveal">Earth and Space have their own reactions on the way, and some will stay hidden until you find them.</p>
+    <p class="aside reveal">Earth and Space have their own reactions on the way, and some will stay hidden until you find them. <a href="unpyred/">More about Unpyred</a></p>
   </section>
 
   <!-- First look: real footage only -->
@@ -153,6 +221,7 @@
     <ul class="links reveal">
       <li><a href="https://www.youtube.com/@harshblade" rel="noopener">YouTube</a></li>
       <li><a href="https://www.instagram.com/harshbladestudios/" rel="noopener">Instagram</a></li>
+      <li><a href="https://x.com/harshbladedev" rel="noopener">X</a></li>
       <li><a href="discord/">Discord</a></li>
       <li><span aria-disabled="true">Steam, soon</span></li>
     </ul>
@@ -163,7 +232,7 @@
 <footer class="foot">
   <p>© 2026 Harshblade</p>
   <p>No concept art here. Game images on this site will only ever be real in-game footage.</p>
-  <p><a href="press.html">Press kit</a></p>
+  <p><a href="unpyred/">About Unpyred</a> &nbsp; <a href="press.html">Press kit</a></p>
 </footer>
 
 <script src="js/atmosphere.js" defer></script>
