@@ -215,7 +215,7 @@ Quiet, square and lettered like a title card.
 - `ground-raised` frame (16:9 with a hairline border for captures, 4:5 for the portrait, shown in full colour by the developer's choice). A slot whose file is missing hides itself or the whole section rather than showing a placeholder image.
 
 ### Unpyred Logo
-- The game title over the fire is the carved Unpyred logo (`img/unpyred-logo.webp`), up to 44rem wide, with one soft dark shadow so it reads over the flame. It is the only place the serif logo appears on the page; Archivo still carries all text. The burning Y is the tab icon.
+- The game title over the fire is the carved Unpyred logo (`img/unpyred-logo.webp`), up to 44rem wide, with one soft dark shadow so it reads over the flame. It is the only place the serif logo appears on the page; Archivo still carries all text. The tab icon is the studio's own mark, the Harshblade H (`brand/README.md`).
 
 ### The Pyre (signature)
 - A full-bleed WebGL fire: domain-warped noise shaped into flame, coloured by a blackbody ramp (deep red to orange to yellow-white), a cracked glowing bed, charred wood with ember rim light, and embers rising. Paired on the opening with a 2D canvas of drifting ash (bone-grey flakes, about 7% warm embers with a soft glow). Both pause off screen and hold one still frame under reduced motion.
